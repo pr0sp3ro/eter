@@ -10,6 +10,11 @@ mpv, yt-dlp and Deno (yt-dlp needs it for YouTube), plus Go 1.24+ to build.
 
 ```sh
 sudo pacman -S mpv yt-dlp deno
+```
+
+From a clone, `./scripts/install.sh` builds eter and installs it to `~/.local/bin`. Or install directly with Go:
+
+```sh
 go install github.com/pr0sp3ro/eter/cmd/eter@latest
 ```
 
